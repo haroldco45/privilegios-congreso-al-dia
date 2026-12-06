@@ -1,1 +1,58 @@
-[]
+[
+ {
+  "archivo": "img/capitolio.jpg",
+  "slot": "capitolio",
+  "titulo": "File:Capitolio Nacional de Colombia Posterior.jpg",
+  "autor": "SC National Guard",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Capitolio_Nacional_de_Colombia_Posterior.jpg"
+ },
+ {
+  "archivo": "img/plenaria.jpg",
+  "slot": "plenaria",
+  "titulo": "File:Selmen David Arana Cano Senador de la República de Colombia.jpg",
+  "autor": "Rasmepo11",
+  "licencia": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Selmen_David_Arana_Cano_Senador_de_la_Rep%C3%BAblica_de_Colombia.jpg"
+ },
+ {
+  "archivo": "img/camioneta.jpg",
+  "slot": "camioneta",
+  "titulo": "File:Toyota Land Cruiser Prado Black Onyx.jpg",
+  "autor": "Throwawayacc222",
+  "licencia": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Toyota_Land_Cruiser_Prado_Black_Onyx.jpg"
+ },
+ {
+  "archivo": "img/bogota.jpg",
+  "slot": "bogota",
+  "titulo": "File:Plaza de Bolívar en Bogotá (Colombia).jpg",
+  "autor": "Javierleiva",
+  "licencia": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Plaza_de_Bol%C3%ADvar_en_Bogot%C3%A1_(Colombia).jpg"
+ },
+ {
+  "archivo": "img/gasolina.jpg",
+  "slot": "gasolina",
+  "titulo": "File:Estacion de telesillas parque del cafe, colombia.jpg",
+  "autor": "Franciscokarriere",
+  "licencia": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Estacion_de_telesillas_parque_del_cafe,_colombia.jpg"
+ },
+ {
+  "archivo": "img/transmilenio.jpg",
+  "slot": "transmilenio",
+  "titulo": "File:Ave Caracas TransMilenio BOG 03 2018 8526.jpg",
+  "autor": "Mariordo (Mario Roberto Durán Ortiz)",
+  "licencia": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Ave_Caracas_TransMilenio_BOG_03_2018_8526.jpg"
+ },
+ {
+  "archivo": "img/trafico.jpg",
+  "slot": "trafico",
+  "titulo": "File:Traffic Jam in Bogota.jpg",
+  "autor": "HighVoltage 5576",
+  "licencia": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Traffic_Jam_in_Bogota.jpg"
+ }
+]
