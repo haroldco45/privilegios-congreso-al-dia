@@ -137,7 +137,8 @@ async function main() {
     .slice(0, MAX_ITEMS);
 
   await writeFile(ARCHIVO, JSON.stringify({ actualizado: new Date().toISOString(), items }, null, 1));
-  await portada(items);
+  // La vista previa se queda con la foto real del Capitolio (scripts/fotos.mjs), no con fotos de personas de las noticias
+  if (process.env.PORTADA_NOTICIAS) await portada(items);
 }
 
 // Una foto real tiene pocos píxeles blancos planos; las infografías y tablas tienen muchos
