@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Privilegios del Congreso al Día — que lo paguen ellos</title>
+<meta name="description" content="¿Carro, chofer y gasolina pagados por todos? Seguimiento ciudadano a las camionetas, escoltas y gastos de transporte de senadores y representantes en Colombia. Encuesta, verdad o mito, calculadora, noticias cada 30 minutos y derecho de petición.">
+<meta name="theme-color" content="#140a0d">
+<link rel="canonical" href="https://privilegios-congreso-al-dia.netlify.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Vibras Positivas HM">
+<meta property="og:title" content="Privilegios del Congreso al Día — ¿carro, chofer y gasolina pagados por todos?">
+<meta property="og:description" content="El Congreso gastó más de $399.000 millones en camionetas en tres años. Vote la encuesta, conozca las cifras y envíe el derecho de petición.">
+<meta property="og:url" content="https://privilegios-congreso-al-dia.netlify.app/">
+<meta property="og:image" content="https://raw.githubusercontent.com/haroldco45/privilegios-congreso-al-dia/main/portada.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="es_CO">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Privilegios del Congreso al Día">
+<meta name="twitter:description" content="¿Carro, chofer y gasolina pagados por todos? Encuesta, cifras y derecho de petición.">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/haroldco45/privilegios-congreso-al-dia/main/portada.jpg">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=1">
+</head>
+<body>
+
+<header class="barra">
+  <a class="marca" href="#inicio"><span class="marca-mw">PC</span><span>Privilegios <b>al Día</b></span></a>
+  <nav class="menu">
+    <a href="#hoy" data-i18n="nav_hoy">Hoy</a>
+    <a href="#encuesta" data-i18n="nav_encuesta">Encuesta</a>
+    <a href="#verdad" data-i18n="nav_verdad">Verdad o mito</a>
+    <a href="#calculadora" data-i18n="nav_calc">Calculadora</a>
+    <a href="#hacer" data-i18n="nav_hacer">Qué hacemos</a>
+    <a href="#peticion" data-i18n="nav_peticion">Petición</a>
+  </nav>
+  <div class="acciones">
+    <button class="btn-lang" id="btnLang" aria-label="Cambiar idioma">EN</button>
+    <button class="btn-act" id="btnActualizar"><span class="giro"></span><span data-i18n="actualizar">Actualizar</span></button>
+  </div>
+</header>
+
+<section class="hero" id="inicio">
+  <div class="hero-fotos" id="heroFotos"></div>
+  <div class="hero-velo"></div>
+  <div class="hero-in">
+    <div class="pildora"><i></i><span data-i18n="hero_pildora">Seguimiento ciudadano · Congreso de Colombia</span></div>
+    <h1 data-i18n="hero_titulo">¿Carro, chofer y gasolina pagados por todos?</h1>
+    <p class="hero-sub" data-i18n="hero_sub">Senadores y representantes andan en camionetas blindadas arrendadas con plata pública y manejadas por escoltas del Estado. Aquí están las cifras, lo que es verdad y lo que no, y cómo exigir que cambie.</p>
+    <div class="contador">
+      <div class="contador-t" data-i18n="cont_t">Desde que abrió esta app, el Congreso lleva gastado en camionetas</div>
+      <div class="contador-n" id="contador">$0</div>
+      <div class="contador-pie" id="contadorPie"></div>
+    </div>
+    <div class="marcador" id="marcador"></div>
+    <p class="hero-pie" data-i18n="hero_pie">Fotos reales del Congreso de Colombia y de las calles de Bogotá.</p>
+  </div>
+</section>
+
+<div class="cinta"><div class="cinta-in" id="cinta"></div></div>
+
+<main>
+
+<section class="bloque" id="hoy">
+  <div class="cab">
+    <h2 data-i18n="hoy_t">Hoy</h2>
+    <span class="vivo"><i></i><span id="hoyFecha"></span></span>
+  </div>
+  <p class="intro" data-i18n="hoy_i">Lo último sobre camionetas, escoltas, gasolina, sueldos y privilegios del Congreso. Se actualiza cada vez que usted entra y el robot trae noticias nuevas cada 30 minutos.</p>
+  <div class="buscador">
+    <input id="q" type="search" data-i18n-ph="buscar_ph" placeholder="Buscar en vivo: camionetas, UNP, gasolina, escoltas…">
+    <button id="btnBuscar" data-i18n="buscar">Buscar</button>
+  </div>
+  <div class="rapidas" id="rapidas"></div>
+  <div class="estado-busq" id="estadoBusq"></div>
+  <div class="tarjetas" id="hoyLista"></div>
+</section>
+
+<section class="bloque region foto-banda" id="encuesta">
+  <h2 data-i18n="en_t">Encuesta: ¿usted qué dice?</h2>
+  <p class="intro" data-i18n="en_i">Vote y vea al instante cómo va. Un voto por celular; puede cambiarlo cuando quiera.</p>
+  <div class="encuestas" id="encuestas"></div>
+  <p class="mini" style="margin-top:14px" data-i18n="en_nota">Encuesta ciudadana informal, no es una medición estadística. La app no guarda su nombre ni sus datos.</p>
+</section>
+
+<section class="bloque oscuro" id="verdad">
+  <h2 data-i18n="vm_t">Verdad o mito</h2>
+  <p class="intro" data-i18n="vm_i">El post que circula dice que el Estado les paga autos, choferes y combustible. Esto es lo que se sabe en Colombia, con su fuente.</p>
+  <div class="vm" id="listaVM"></div>
+</section>
+
+<section class="bloque gris" id="calculadora">
+  <h2 data-i18n="ca_t">Calculadora: ¿cuánto nos cuesta?</h2>
+  <p class="intro" data-i18n="ca_i">Mueva las barras. El arriendo de cada camioneta va de $14 a $20 millones al mes, y cada representante tiene derecho a dos.</p>
+  <div class="calc">
+    <div class="calc-ctl">
+      <label><b><span data-i18n="ca_valor">Arriendo mensual por camioneta</span><span id="cValorTxt"></span></b><input type="range" id="cValor" min="10" max="20" step="0.5" value="14"></label>
+      <label><b><span data-i18n="ca_cuantas">Camionetas por congresista</span><span id="cCuantasTxt"></span></b><input type="range" id="cCuantas" min="1" max="3" step="1" value="2"></label>
+      <label><b><span data-i18n="ca_total">Camionetas en total</span><span id="cTotalTxt"></span></b><input type="range" id="cTotal" min="50" max="500" step="1" value="401"></label>
+      <p class="mini" id="calcFuente"></p>
+    </div>
+    <div class="calc-res" id="calcRes"></div>
+  </div>
+</section>
+
+<section class="bloque" id="promesas">
+  <h2 data-i18n="pr_t">Lo que se prometió</h2>
+  <p class="intro" data-i18n="pr_i">Promesas y decisiones sobre los privilegios del Congreso, quién las hizo y si se cumplieron.</p>
+  <div class="promesas" id="listaPromesas"></div>
+</section>
+
+<section class="bloque gris" id="hacer">
+  <h2 data-i18n="ha_t">¿Qué hacemos para que sea efectivo?</h2>
+  <p class="intro" data-i18n="ha_i">Estar de acuerdo no basta. Estos son caminos legales y concretos para que el cambio pase de los comentarios a la realidad.</p>
+  <div class="acciones-l" id="listaAcciones"></div>
+</section>
+
+<section class="bloque" id="linea">
+  <h2 data-i18n="li_t">Cómo llegamos hasta aquí</h2>
+  <ol class="linea" id="lineaT"></ol>
+</section>
+
+<section class="bloque oscuro" id="quienresponde">
+  <h2 data-i18n="qu_t">¿Quién responde?</h2>
+  <p class="intro" data-i18n="qu_i">Las entidades que deciden sobre las camionetas y los escoltas del Congreso. A todas les llega la petición de abajo.</p>
+  <div class="regiones" id="autoridades"></div>
+</section>
+
+<section class="bloque" id="videos">
+  <h2 data-i18n="vi_t">Videos reales</h2>
+  <p class="intro" data-i18n="vi_i">Reportajes y debates sobre los privilegios del Congreso. El robot busca videos nuevos cada 30 minutos.</p>
+  <div class="reproductor" id="reproductor"></div>
+  <div class="videos" id="listaVideos"></div>
+</section>
+
+<section class="bloque gris" id="preguntas">
+  <h2 data-i18n="pg_t">Lo que queremos saber</h2>
+  <div class="preguntas" id="listaPreguntas"></div>
+</section>
+
+<section class="bloque peticion" id="peticion">
+  <h2 data-i18n="pe_t">Derecho de petición: que nos digan quién paga</h2>
+  <p class="intro" data-i18n="pe_i">Llene sus datos y envíe una sola petición a todas las entidades a la vez. Deben responder en 15 días hábiles, o 10 si se piden documentos (artículo 23 de la Constitución y Ley 1755 de 2015). Si una entidad no es la competente, debe pasarla a la que sí.</p>
+  <div class="pet-grid">
+    <form id="formPet" class="pet-form">
+      <label><span data-i18n="pe_nombre">Nombre completo</span><input name="nombre" required></label>
+      <label><span data-i18n="pe_cc">Cédula</span><input name="cc" inputmode="numeric" required></label>
+      <label><span data-i18n="pe_ciudad">Ciudad</span><input name="ciudad" value="Caucasia, Antioquia" required></label>
+      <label><span data-i18n="pe_correo">Su correo para la respuesta</span><input name="correo" type="email" required></label>
+      <label><span data-i18n="pe_tel">Celular (opcional)</span><input name="tel" inputmode="tel"></label>
+      <label><span data-i18n="pe_soy">Usted es</span><select name="soy" id="selSoy"></select></label>
+      <div class="pet-dest"><span data-i18n="pe_dest">Se envía a</span><ul id="destinos"></ul></div>
+      <div class="pet-botones">
+        <button type="submit" class="btn-prim" data-i18n="pe_enviar">Enviar a todas las entidades</button>
+        <button type="button" id="btnGmail" class="btn-sec" data-i18n="pe_gmail">Abrir en Gmail</button>
+        <button type="button" id="btnCopiar" class="btn-sec" data-i18n="pe_copiar">Copiar texto</button>
+      </div>
+      <p class="mini" data-i18n="pe_nota">La app no guarda sus datos: el correo sale desde su propia cuenta. El Senado también recibe peticiones en su formulario web. Revise los correos antes de enviar; pueden cambiar.</p>
+    </form>
+    <pre class="pet-texto" id="petTexto"></pre>
+  </div>
+</section>
+
+<section class="bloque" id="fuentes">
+  <h2 data-i18n="fu_t">Todas las noticias</h2>
+  <div class="lista-fuentes" id="todas"></div>
+  <button class="btn-sec centro" id="btnMas" data-i18n="ver_mas">Ver más</button>
+</section>
+
+</main>
+
+<footer class="pie">
+  <div>
+    <b>Vibras Positivas HM</b>
+    <p data-i18n="pie_txt">App ciudadana independiente. No es del Congreso, del Gobierno ni de ningún partido. Los datos vienen de medios de comunicación y entidades públicas, siempre con su fuente.</p>
+    <p class="mini" id="creditosFotos"></p>
+    <p>Caucasia, Antioquia · WhatsApp <a href="https://wa.me/573117700431">311 770 0431</a></p>
+  </div>
+  <div class="pie-der">
+    <button class="btn-prim" id="btnCompartir" data-i18n="compartir">Compartir por WhatsApp</button>
+    <p class="mini" id="robotHora"></p>
+  </div>
+</footer>
+
+<script src="app.js?v=1"></script>
+</body>
+</html>

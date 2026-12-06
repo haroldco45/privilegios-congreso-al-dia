@@ -1,0 +1,14 @@
+{
+  "name": "Privilegios del Congreso al Día",
+  "short_name": "Privilegios",
+  "description": "Seguimiento ciudadano a las camionetas, escoltas y gasolina del Congreso, con encuesta y derecho de petición — Vibras Positivas HM",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#140a0d",
+  "theme_color": "#140a0d",
+  "lang": "es-CO",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
