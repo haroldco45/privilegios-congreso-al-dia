@@ -38,5 +38,21 @@
   "autor": "HighVoltage 5576",
   "licencia": "CC BY-SA 4.0",
   "url": "https://commons.wikimedia.org/wiki/File:Traffic_Jam_in_Bogota.jpg"
+ },
+ {
+  "archivo": "img/plenaria.jpg",
+  "slot": "plenaria",
+  "titulo": "File:Alex Sastoque, El Capitolio Nacional de Colombia, Congreso de la República, Exposicion Arte Visionario por la Paz, 2013.jpg",
+  "autor": "Sastoqueart",
+  "licencia": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Alex_Sastoque,_El_Capitolio_Nacional_de_Colombia,_Congreso_de_la_Rep%C3%BAblica,_Exposicion_Arte_Visionario_por_la_Paz,_2013.jpg"
+ },
+ {
+  "archivo": "img/gasolina.jpg",
+  "slot": "gasolina",
+  "titulo": "File:2018 Bogotá - Gasolinera Texaco Autopista Norte con calle 76.jpg",
+  "autor": "Felipe Restrepo Acosta",
+  "licencia": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:2018_Bogot%C3%A1_-_Gasolinera_Texaco_Autopista_Norte_con_calle_76.jpg"
  }
 ]
