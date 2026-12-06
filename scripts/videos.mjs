@@ -9,9 +9,9 @@ const CONSULTAS = [
   'esquemas de seguridad UNP congresistas', 'De la Espriella UNP esquemas'
 ];
 const MAX_DIAS = 365; // solo videos del último año
-const RELEVANTE = /congres|senad|representante|c[aá]mara|unp|esquema/i;
+const RELEVANTE = /congres|senad|representante|c[aá]mara|\bunp\b|esquema/i;
 const LUGAR = /camionet|blindad|carro|escolt|gasolin|privilegi|salari|sueldo|prima|austeridad|vi[aá]tic|esquema|colombia|petro|espriella/i;
-const FUERA = /m[eé]xic|per[uú]|chile|argentin|espa[ñn]a|ecuador|venezuel|bolivia|diputad|minecraft|roblox/i;
+const FUERA = /m[eé]xic|per[uú]\b|chile|argentin|espa[ñn]a|ecuador|venezuel|bolivia|diputad|minecraft|roblox/i;
 
 function diasDesde(hace) {
   const t = (hace || '').toLowerCase().replace('transmitido', '');

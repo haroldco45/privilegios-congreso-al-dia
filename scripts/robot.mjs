@@ -26,10 +26,12 @@ const CONSULTAS = [
   'tiquetes congresistas'
 ];
 
-const CONG = /congres|senad|representante|c[aá]mara|parlament|capitolio|unp|unidad nacional de protecci|esquemas? de (seguridad|protecci)/i;
-const TEMA = /camionet|blindad|carro|veh[ií]cul|escolt|gasolin|combustible|peaj|privilegi|salari|sueldo|prima|austeridad|vi[aá]tic|esquema|tiquete|gasto/i;
-const FUERA = /m[eé]xic|per[uú]|chile|argentin|espa[ñn]a|ecuador|venezuel|bolivia|paraguay|uruguay|guatemala|honduras|panam[aá]|costa rica|rep[uú]blica dominicana|el salvador|nicaragua|estados unidos|ee\.? ?uu|diputad/i;
-const relevante = t => CONG.test(t) && TEMA.test(t) && !FUERA.test(t);
+const CONG = /congres|senador|senado\b|representantes? a la c[aá]mara|c[aá]mara de representantes|parlamentari|capitolio/i;
+const PRIV = /camionet|blindad|escolt|esquema|gasolin|combustible|peaj|privilegi|salari|sueldo|prima|austeridad|vi[aá]tic|tiquete|carros? oficial|veh[ií]culos? oficial/i;
+const UNP = /\bunp\b|unidad nacional de protecci/i;
+const UNP2 = /congres|senad|representante|espriella|revis|desmont|austeridad|recort|camionetas blindadas|deuda|arriendo|alquiler/i;
+const FUERA = /m[eé]xic|per[uú]\b|chile|argentin|espa[ñn]a|ecuador|venezuel|bolivia|paraguay|uruguay|guatemala|honduras|panam[aá]|costa rica|rep[uú]blica dominicana|el salvador|nicaragua|estados unidos|ee\.? ?uu|diputad|\broca\b|soat|iva\b|h[ií]brid|matr[ií]cula|cdmx|playa del carmen|s\/ ?\d/i;
+const relevante = (t, f = '') => ((CONG.test(t) && PRIV.test(t)) || (UNP.test(t) && UNP2.test(t))) && !FUERA.test(t + ' ' + f);
 
 function limpiar(t = '') {
   return t
@@ -102,12 +104,12 @@ const clave = t => t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').repl
 async function main() {
   let previo = { items: [] };
   try { previo = JSON.parse(await readFile(ARCHIVO, 'utf8')); } catch {}
-  const mapa = new Map(previo.items.map(i => [clave(i.titulo), i]));
+  const mapa = new Map(previo.items.filter(i => relevante(i.titulo, i.fuente)).map(i => [clave(i.titulo), i]));
 
   let nuevos = 0;
   for (const q of CONSULTAS) {
     for (const it of await buscar(q)) {
-      if (!relevante(it.titulo)) continue;
+      if (!relevante(it.titulo, it.fuente)) continue;
       const k = clave(it.titulo);
       if (mapa.has(k)) continue;
       mapa.set(k, it); nuevos++;

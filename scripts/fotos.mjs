@@ -6,10 +6,10 @@ import { CAPA } from './capa.mjs';
 const UA = 'PrivilegiosCongresoAlDia/1.0 (https://github.com/haroldco45/privilegios-congreso-al-dia; app ciudadana de Vibras Positivas HM)';
 const SLOTS = [
   { id: 'capitolio', q: ['Capitolio Nacional de Colombia', 'Capitolio Nacional Bogotá fachada', 'Capitolio Nacional Plaza de Bolívar'], debe: /capitolio/i },
-  { id: 'plenaria', q: ['Congreso de Colombia plenaria', 'Senado de Colombia sesión plenaria', 'Cámara de Representantes Colombia sesión', 'Salón Elíptico Capitolio'], debe: /congreso|senado|c[aá]mara|el[ií]ptico|plenaria|capitolio/i },
+  { id: 'plenaria', q: ['Salón Elíptico Capitolio Nacional', 'Congreso de Colombia plenaria', 'Senado de Colombia sesión plenaria', 'Capitolio Nacional Colombia interior'], debe: /el[ií]ptic|plenaria|sesi[oó]n|hemiciclo|interior|congreso/i, no: /senador|senadora|representante a|retrato|portrait|posesi/i },
   { id: 'camioneta', q: ['Toyota Land Cruiser Prado black', 'Toyota Prado negra', 'Toyota Land Cruiser Prado', 'black SUV Toyota'], debe: /toyota|prado|land cruiser/i, no: /interior|engine|motor|rally|dakar/i },
   { id: 'bogota', q: ['Plaza de Bolívar Bogotá', 'Bogotá Plaza de Bolívar Capitolio', 'Bogotá centro histórico'] },
-  { id: 'gasolina', q: ['estación de servicio Colombia', 'gasolinera Colombia', 'Terpel estación', 'gas station Bogotá'], debe: /colombia|bogot|terpel|primax|biomax|medell|cali/i },
+  { id: 'gasolina', q: ['estación de servicio gasolina Colombia', 'Terpel estación de servicio', 'gasolinera Bogotá', 'gas station pump', 'fuel pump nozzle'], debe: /gasolin|estaci[oó]n de servicio|terpel|primax|fuel|gas station|petrol|surtidor|pump/i, no: /telesilla|cable|metro|tren|train/i },
   { id: 'transmilenio', q: ['TransMilenio Bogotá bus', 'TransMilenio estación', 'TransMilenio'], debe: /transmilenio/i },
   { id: 'trafico', q: ['tráfico Bogotá carrera séptima', 'Bogotá traffic', 'Avenida Séptima Bogotá'], debe: /bogot/i }
 ];
