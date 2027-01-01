@@ -1,6 +1,15 @@
 {
- "actualizado": "2027-01-01T09:56:19.965Z",
+ "actualizado": "2027-01-01T18:20:53.414Z",
  "items": [
+  {
+   "publicado": "2027-01-01T18:20:46.412Z",
+   "id": "jclvaOm86hg",
+   "titulo": "Colombia: proteger a un congresista costó más de 2 años de salario mínimo al mes",
+   "canal": "Hecho Generador",
+   "hace": "hace 1 h",
+   "duracion": "1:26",
+   "visto": "2027-01-01T18:20:48.123Z"
+  },
   {
    "publicado": "2026-12-31T21:36:09.752Z",
    "id": "9JzbW_xL3fw",
@@ -90,6 +99,15 @@
    "hace": "hace 9 h",
    "duracion": "9:26",
    "visto": "2026-12-18T22:12:53.251Z"
+  },
+  {
+   "publicado": "2026-12-18T18:20:46.412Z",
+   "id": "dXYgRzSqdLU",
+   "titulo": "ASÍ QUIERE EL GOBIERNO BORRAR EL GOLPE AL SOAT Y A LA GASOLINA EN EL CONGRESO",
+   "canal": "Tercer Canal",
+   "hace": "hace 2 sem.",
+   "duracion": "1:51",
+   "visto": "2027-01-01T18:20:48.709Z"
   },
   {
    "publicado": "2026-12-18T00:52:02.369Z",
@@ -252,24 +270,6 @@
    "hace": "hace 1 día",
    "duracion": "5:28",
    "visto": "2026-12-11T12:09:23.996Z"
-  },
-  {
-   "publicado": "2026-12-10T05:59:49.599Z",
-   "id": "22fbx-zpPEQ",
-   "titulo": "\"RESPONSABLE\": Inesperada advertencia tras anuncio de Abelardo De La Espriella sobre esquemas de UNP",
-   "canal": "RED MÁS Noticias",
-   "hace": "hace 12 h",
-   "duracion": "11:13",
-   "visto": "2026-12-10T05:59:56.393Z"
-  },
-  {
-   "publicado": "2026-12-10T05:59:49.599Z",
-   "id": "JddTcDjtSc4",
-   "titulo": "De La Espriella anuncia más retiros de esquemas de seguridad: ¿a quiénes afecta?",
-   "canal": "VANGUARDIA",
-   "hace": "hace 10 h",
-   "duracion": "1:55",
-   "visto": "2026-12-10T05:59:56.393Z"
   }
  ]
 }
