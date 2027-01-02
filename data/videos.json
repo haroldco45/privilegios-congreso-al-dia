@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T23:54:44.878Z",
+ "actualizado": "2027-01-02T06:49:35.944Z",
  "items": [
   {
    "publicado": "2027-01-01T23:54:38.247Z",
@@ -18,6 +18,15 @@
    "hace": "hace 1 h",
    "duracion": "1:26",
    "visto": "2027-01-01T18:20:48.123Z"
+  },
+  {
+   "publicado": "2027-01-01T06:49:29.293Z",
+   "id": "QTRu-vi-SA4",
+   "titulo": "Colombia: un congresista gana en un mes lo que tú en más de 2 años",
+   "canal": "Hecho Generador",
+   "hace": "hace 1 día",
+   "duracion": "1:45",
+   "visto": "2027-01-02T06:49:32.124Z"
   },
   {
    "publicado": "2026-12-31T21:36:09.752Z",
@@ -261,15 +270,6 @@
    "hace": "Transmitido hace 6 días",
    "duracion": "24:51",
    "visto": "2026-12-18T00:52:08.637Z"
-  },
-  {
-   "publicado": "2026-12-10T12:09:21.545Z",
-   "id": "Mlf-ULMPCJc",
-   "titulo": "Así ven los congresistas el aumento del salario mínimo en Colombia: posiciones y argumentos",
-   "canal": "Carolay Morales | Las noticias sin ruido",
-   "hace": "hace 1 día",
-   "duracion": "9:12",
-   "visto": "2026-12-11T12:09:23.996Z"
   }
  ]
 }
